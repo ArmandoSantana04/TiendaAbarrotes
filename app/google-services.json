@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "524287957386",
+    "project_id": "tiendaabarrotes-a251c",
+    "storage_bucket": "tiendaabarrotes-a251c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524287957386:android:5fd342afb4bb080012d073",
+        "android_client_info": {
+          "package_name": "mx.tecnm.cdhidalgo.tiendaabarrotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaLaDl7fK_TYFCK9Xk2YG61wLQQjDm6fg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

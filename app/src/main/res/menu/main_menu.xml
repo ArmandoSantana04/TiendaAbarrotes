@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_cart"
+        android:title="Carrito"
+        android:icon="@drawable/ic_cart"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menu_wishlist"
+        android:title="Mis Favoritos"
+        android:icon="@android:drawable/btn_star"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menu_login"
+        android:title="Iniciar Sesión"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_logout"
+        android:title="Cerrar Sesión"
+        app:showAsAction="never" />
+
+</menu>
